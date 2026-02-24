@@ -1,0 +1,35 @@
+# dependencies
+node_modules/
+
+# environment variables
+.env
+.env.*
+
+# logs
+logs/
+*.log
+npm-debug.log*
+
+# build files
+dist/
+build/
+
+# coverage
+coverage/
+
+# temporary files
+tmp/
+temp/
+
+# uploads (if storing locally)
+uploads/
+public/uploads/
+
+# editor files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# misc
+*.pem
